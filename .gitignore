@@ -1,0 +1,6 @@
+.env
+.env.*
+supabase/.temp/
+supabase/setup.sql
+node_modules/
+.DS_Store
